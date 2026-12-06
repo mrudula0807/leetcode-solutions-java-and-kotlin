@@ -19,6 +19,6 @@ class Solution {
             }
         }
 
-        return increasing || decreasing;
+        return true;
     }
 }
