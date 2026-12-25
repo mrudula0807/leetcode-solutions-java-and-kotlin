@@ -8,23 +8,12 @@ class Solution {
         int[] colCount = new int[n];
 
         for(int i = 0; i < m; i++){
-            int rowSum = 0;
-
             for(int j = 0; j < n; j++){
-                rowSum += mat[i][j];
+                if(mat[i][j] == 1){
+                    rowCount[i]++;
+                    colCount[j]++;
+                }
             }
-
-            rowCount[i] = rowSum;
-        }
-
-        for(int j = 0; j < n; j++){
-            int colSum = 0;
-
-            for(int i = 0; i < m; i++){
-                colSum += mat[i][j];
-            }
-
-            colCount[j] = colSum;
         }
 
         int count = 0;
